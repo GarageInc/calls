@@ -42,7 +42,7 @@ bun run dev
 
 Ключи Cloudflare TURN держите на сервере: `TURN_KEY_ID` и `TURN_KEY_API_TOKEN`. Образец в `.env.example`. В сборку клиента их не кладите. Браузер берёт ICE с `/api/ice`. STUN и публичный TURN PeerJS остаются всегда. Cloudflare TURN добавляется, если сервер выдал короткий ключ.
 
-Заход на сайт уходит в бот `@mamin_kabinet_bot`. На сервере для этого нужны `NOTIFY_SECRET` и `NOTIFY_URL`. Код комнаты в карточку захода не кладут. Токен и секреты в git не кладут.
+На сервере для уведомлений о заходе нужны `NOTIFY_SECRET` и `NOTIFY_URL`. Код комнаты в карточку захода не кладут. Токен и секреты в git не кладут.
 
 Публикация на Cloudflare Pages: `bun run build`, затем `npx wrangler pages deploy dist --project-name zvonki`.
 
@@ -82,6 +82,6 @@ Tests: `bun run test`. Camera, PeerJS, and the network are mocked.
 
 Keep Cloudflare TURN keys on the server: `TURN_KEY_ID` and `TURN_KEY_API_TOKEN`. See `.env.example`. Do not put them in the client build. The browser loads ICE from `/api/ice`. STUN and the public PeerJS TURN stay on. Cloudflare TURN is added when the server issues a short-lived key.
 
-Each visit is sent to `@mamin_kabinet_bot`. The server needs `NOTIFY_SECRET` and `NOTIFY_URL` for that. The room code is not put on the visit card. Do not put tokens or secrets in git.
+Visit notices need `NOTIFY_SECRET` and `NOTIFY_URL` on the server. The room code is not put on the visit card. Do not put tokens or secrets in git.
 
 Publish on Cloudflare Pages: `bun run build`, then `npx wrangler pages deploy dist --project-name zvonki`.

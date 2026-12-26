@@ -38,6 +38,6 @@ Tests: `bun run test`. Camera, PeerJS, and the network are mocked.
 
 Keep Cloudflare TURN keys on the server: `TURN_KEY_ID` and `TURN_KEY_API_TOKEN`. See `.env.example`. Do not put them in the client build. The browser loads ICE from `/api/ice`. STUN and the public PeerJS TURN stay on. Cloudflare TURN is added when the server issues a short-lived key.
 
-Each visit is sent to `@mamin_kabinet_bot`. The server needs `NOTIFY_SECRET` and `NOTIFY_URL` for that. The room code is not put on the visit card. Do not put tokens or secrets in git.
+Visit notices need `NOTIFY_SECRET` and `NOTIFY_URL` on the server. The room code is not put on the visit card. Do not put tokens or secrets in git.
 
 Publish on Cloudflare Pages: `bun run build`, then `npx wrangler pages deploy dist --project-name zvonki`.
